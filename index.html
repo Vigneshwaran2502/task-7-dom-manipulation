@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task 7 - DOM Manipulation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1 id="mainTitle">Welcome Vignesh 👋</h1>
+    <p id="desc">
+      This page demonstrates <b>JavaScript DOM manipulation</b>.
+    </p>
+
+    <!-- Buttons -->
+    <div class="btn-group">
+      <button id="changeTextBtn">Change Text</button>
+      <button id="changeColorBtn">Change Color</button>
+      <button id="toggleThemeBtn">Toggle Theme</button>
+      <button id="addItemBtn">Add List Item</button>
+      <button id="removeItemBtn">Remove List Item</button>
+    </div>
+
+    <!-- Dynamic List -->
+    <h2>My Tasks</h2>
+    <ul id="taskList">
+      <li>Learn HTML</li>
+      <li>Learn CSS</li>
+      <li>Learn JavaScript</li>
+    </ul>
+
+    <p id="statusText">✅ Ready</p>
+  </div>
+
+  <!-- ✅ JS should load at the end -->
+  <script src="script.js"></script>
+</body>
+</html>
