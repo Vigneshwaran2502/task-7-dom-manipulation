@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A responsive and accessible image gallery with a modal view.">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>Image Gallery</h1>
+    </header>
+
+    <main>
+        <div class="gallery-container">
+            <!-- Images will be populated here -->
+            <button class="gallery-item" aria-label="View Image 1">
+                <img src="images/gallery_image_1.png" alt="Detail of modern architecture" loading="lazy">
+                <div class="overlay"><span>View</span></div>
+            </button>
+            <button class="gallery-item" aria-label="View Image 2">
+                <img src="images/gallery_image_2.png" alt="Mountain landscape at sunset" loading="lazy">
+                <div class="overlay"><span>View</span></div>
+            </button>
+            <button class="gallery-item" aria-label="View Image 3">
+                <img src="images/gallery_image_3.png" alt="Close up of a flower" loading="lazy">
+                <div class="overlay"><span>View</span></div>
+            </button>
+            <button class="gallery-item" aria-label="View Image 4">
+                <img src="images/gallery_image_4.png" alt="Abstract digital art" loading="lazy">
+                <div class="overlay"><span>View</span></div>
+            </button>
+             <button class="gallery-item" aria-label="View Image 5">
+                <img src="https://picsum.photos/id/1015/600/400" alt="River valley" loading="lazy">
+                <div class="overlay"><span>View</span></div>
+            </button>
+            <button class="gallery-item" aria-label="View Image 6">
+                <img src="https://picsum.photos/id/1016/600/400" alt="Canyon view" loading="lazy">
+                <div class="overlay"><span>View</span></div>
+            </button>
+             <button class="gallery-item" aria-label="View Image 7">
+                <img src="https://picsum.photos/id/1018/600/400" alt="Nature scene" loading="lazy">
+                <div class="overlay"><span>View</span></div>
+            </button>
+            <button class="gallery-item" aria-label="View Image 8">
+                <img src="https://picsum.photos/id/1019/600/400" alt="Architecture shot" loading="lazy">
+                <div class="overlay"><span>View</span></div>
+            </button>
+        </div>
+    </main>
+
+    <!-- Modal -->
+    <div id="imageModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-content">
+            <button id="closeModal" class="close-btn" aria-label="Close modal">&times;</button>
+            <img id="modalImage" src="" alt="">
+            <p id="modalCaption"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Image Gallery Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
